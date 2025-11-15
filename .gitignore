@@ -57,3 +57,28 @@ playground/
 saves/
 *.lock
 
+# 根目录下的临时脚本（保留本地但不提交到Git）
+build_audio_alignment_dataset.py
+convert_cinepile_batch.py
+convert_finevideo_batch.py
+convert_finevideo_streaming.py
+convert_finevideo_to_json.py
+download.py
+download1.py
+download_cinepile.py
+download_finevideo.py
+download_to_edrive.py
+download_to_edrive_improved.py
+evaluate_stage1.py
+evaluate_test_results.py
+login_huggingface.py
+merge_and_eval.py
+merge_train_val.py
+merge_val_to_train.py
+monitor_download.py
+monitor_gpu.py
+proxy_run.py
+resume_download.py
+simulate_training_load.py
+visualize_training.py
+
