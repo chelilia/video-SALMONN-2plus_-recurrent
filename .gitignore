@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+
+# 大文件和模型检查点
+*.tar
+*.tar.gz
+*.zip
+checkpoint/
+models/
+wandb/
+output/
+result/
+
+# 数据文件
+data/
+dataset/
+preprocess_dataset/
+test_data/
+
+# 环境文件
+flash_wheels/
+wheels/
+torchcodec_wheels/
+*.whl
+venv/
+env/
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 日志和临时文件
+*.log
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+*.mov
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 其他
+playground/
+saves/
+*.lock
+

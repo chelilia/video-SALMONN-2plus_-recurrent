@@ -1,0 +1,44 @@
+# .dockerignore
+# 排除不需要的文件，减小镜像大小
+
+# Python 环境（不需要，在容器内重新安装）
+video-salmonn2-env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Git 相关
+.git/
+.gitignore
+.gitattributes
+
+# 输出和临时文件
+output/
+dataset/
+*.log
+*.tmp
+*.cache
+
+# 文档和说明（可选，如果需要可以保留）
+*.md
+!README.md
+
+# 数据文件（应通过挂载方式提供）
+data/
+checkpoint/
+*.mp4
+*.mp3
+*.wav
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 其他
+.DS_Store
+Thumbs.db
+
