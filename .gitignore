@@ -82,3 +82,14 @@ resume_download.py
 simulate_training_load.py
 visualize_training.py
 
+# 根目录下的临时 shell 脚本（保留本地但不提交到Git）
+monitor_gpu.sh
+regenerate_audio_dataset.sh
+run_batch_transfer.sh
+run_cinepile_batch.sh
+run_download_cinepile.sh
+run_streaming_transfer.sh
+run_test_singularity.sh
+setup_proxy.sh
+push_with_token.sh
+
